@@ -36,7 +36,7 @@ INSERT INTO users (username, email, password_hash)
 VALUES (
   'catalogue_orion',
   'orion47@example.com',
-  'REMPLACER_PAR_LE_HASH_BCRYPT'
+  '$2b$10$I8kDuzkBuZYkY8mC6QCTVuZ5K9Z.w.fjJNQ/5iNkJ.6qXGcwbeoXe'
 )
 ON DUPLICATE KEY UPDATE
   email = VALUES(email),
